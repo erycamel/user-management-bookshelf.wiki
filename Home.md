@@ -240,3 +240,5 @@ Screen Shot 2016-03-08 at 3.50.20 PM
 Wrap Up
 
 And there you have it.  A secure API with roles in only about 100 lines of code.  This was the best system I came up with after much experimentation and searching.  Do you have different ideas?  Suggestions for improvements?  Found an error in the code?  Let me know in the comments below.
+
+http://roblouie.com/article/156/role-based-authentication-in-node-with-mysql-passport-bookshelf-and-express/
